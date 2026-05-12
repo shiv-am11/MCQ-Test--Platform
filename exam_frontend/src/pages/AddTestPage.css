@@ -1,0 +1,63 @@
+.add-test-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.add-test-container h1 {
+  text-align: center;
+  color: #2e7d32;
+}
+
+.test-form input,
+.test-form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.question-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background-color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.add-btn {
+  background-color: #1976d2;
+  color: white;
+}
+
+.submit-btn {
+  background-color: #388e3c;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.status-msg {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #444;
+}

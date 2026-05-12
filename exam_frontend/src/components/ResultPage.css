@@ -1,0 +1,143 @@
+.result-page {
+  padding: 30px;
+  width: 100%;
+  text-align: center;
+  background: #eef5ff;
+  min-height: 100vh;
+}
+
+/* Title */
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #222;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Grade Card */
+.grade-card {
+  background: #e8fcee;
+  padding: 30px;
+  border-radius: 20px;
+  width: 70%;
+  margin: auto;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.grade {
+  font-size: 70px;
+  color: #00a231;
+  margin-bottom: 10px;
+}
+
+.score {
+  font-size: 22px;
+  color: #333;
+}
+
+.status {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.pass {
+  color: #0f9d58;
+}
+
+.fail {
+  color: #d64040;
+}
+
+.criteria {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #777;
+}
+
+/* Stat Cards */
+.stats-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.stat-card {
+  width: 240px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-title {
+  font-size: 16px;
+  color: #555;
+}
+
+.stat-number {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Colors */
+.total { border-left: 6px solid #ff8b3d; }
+.correct { border-left: 6px solid #1fb851; }
+.wrong { border-left: 6px solid #e34242; }
+
+/* Charts */
+.charts-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.chart-card {
+  width: 420px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons */
+.button-row {
+  margin-top: 40px;
+}
+
+.btn-review,
+.btn-dashboard {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.btn-review {
+  background: #007bff;
+  color: white;
+}
+
+.btn-dashboard {
+  background: #004cb7;
+  color: white;
+}
+
+.btn-review:hover,
+.btn-dashboard:hover {
+  opacity: 0.9;
+}
+.trophy-img img{
+  width: 150px;
+}

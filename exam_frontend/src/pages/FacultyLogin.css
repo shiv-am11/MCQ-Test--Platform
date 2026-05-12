@@ -1,0 +1,17 @@
+.container-c{
+  background:linear-gradient(to bottom right, #d8efff, #e7f6ff);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login-container h2{
+    font-size: 2.50rem;
+  font-weight: bold;
+  background: linear-gradient(to right, #0095ff, #00bcbc, #0095ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeIn 0.5s ease-out;
+  margin-bottom: 1.4rem;
+}

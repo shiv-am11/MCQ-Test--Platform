@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+}
+.container{
+    padding-inline: 35px;
+}
+body{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    padding-inline: 13vh;
+}
+.header h2{
+    color: #2e78dd;
+    font-size: 30px;
+}
+.getStartedBtn{
+    background-color: #2e78dd;
+    color: white;
+    font-size: 17px;
+    width: 9vw;
+    border: none;
+    border-radius: 7px;
+    height: 42px;
+}
+.getStartedBtn:hover{
+    background-color: #004cb7;
+    transform: scale(1.05);
+    cursor: pointer;
+    transition: all 0.3s ease; }
+.card{
+    padding-left: 90px;
+    margin-top: 11vh;
+}
+
+.card h2{
+    font-size: 60px;
+}
+.card p{
+    color: #575757;
+    font-size: 30px;
+    justify-content: center;
+    padding-right: 30xw;
+    margin-top: 29px;
+    margin-right: 111px;
+    margin-bottom: 90px;
+}
+.classContainer{
+    display: flex;
+    align-items: center;
+}
+.cardItems{
+    margin-right: 20px;
+}
+
+.button-container {
+  display: flex;
+  gap: 50px;
+  margin-top: 30px;
+}
+
+.home-btn {
+  padding: 15px 30px;
+  font-size: 22px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.home-btn:hover {
+  transform: scale(1.05);
+}
+
+.student-btn {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px;
+  width: 17vw;
+  height: 60px;
+}
+
+.student-btn:hover {
+  background-color: #45a049;
+}
+
+.faculty-btn {
+  background-color: #2196f3;
+  color: white;
+  padding: 10px;
+  width: 17vw;
+  height: 60px;
+}
+
+.faculty-btn:hover {
+  background-color: #0b7dda;
+}
+
+.Img img{
+    width: 36vw;
+}
+.Img{
+    margin-right: 80px;
+}
+.Working h1{
+  margin-top: 100px;
+  text-align: center;
+  font-weight: 400;
+  font-size: 40px;
+  margin-bottom: 60px;
+}
+.box-1{
+  width: 420px;
+  height: 420px;
+  background-color: white;
+  border-radius: 9px;
+  box-shadow: 0 4px 12px rgb(121, 152, 255);
+  text-align: center;
+}
+.box-1 img{
+  width: 200px;
+  margin-top: 60px;
+}
+.box-1 h1{
+  margin-top: 20px;
+  font-weight: 600;
+}
+.box-1 p{
+  font-size: 17px;
+  margin-top: 15px;
+  padding-inline: 40px;
+  word-spacing: 2px;
+}
+.box-2{
+  width: 420px;
+  height: 420px;
+  background-color: white;
+  border-radius: 9px;
+  box-shadow: 0 4px 12px #053fab;
+  text-align: center;
+}
+.box-2 img{
+  width: 170px;
+  margin-top: 30px;
+}
+.box-2 h1{
+  margin-top: 20px;
+  font-weight: 600;
+}
+.box-2 p{
+  font-size: 17px;
+  margin-top: 15px;
+  padding-inline: 40px;
+  word-spacing: 2px;
+}
+.box-3{
+  width: 420px;
+  height: 420px;
+  background-color: white;
+  border-radius: 9px;
+  box-shadow: 0 4px 12px #5cdbca;
+  text-align: center;
+}
+.box-3 img{
+  width: 200px;
+  margin-top: 60px;
+}
+.box-3 h1{
+  margin-top: 20px;
+  font-weight: 600;
+}
+.box-3 p{
+  font-size: 17px;
+  margin-top: 15px;
+  padding-inline: 40px;
+  word-spacing: 2px;
+}
+.info-display{
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-bottom: 50px;
+}

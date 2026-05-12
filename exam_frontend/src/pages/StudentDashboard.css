@@ -1,0 +1,267 @@
+
+.main-Container{
+  display: flex;
+}
+.dashboard-container {
+  width: 90%;
+  margin: auto;
+  padding-top: 30px;
+  font-family: "Poppins", sans-serif;
+}
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcome-title {
+  font-size: 28px;
+  font-weight: 600;
+}
+.card-description {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 9px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-icon {
+  width: 40px;
+  height: 40px;
+}
+
+.LogOut {
+  padding: 8px 18px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ff5c5c;
+  color: white;
+  transition: 0.3s ease;
+  margin-right: 10px;
+  width: 100px;
+  
+}
+
+.logout-btn:hover {
+  background: #ff3636;
+}
+.divider {
+  height: 1px;
+  width: 100%;
+  background: #dcdcdc;
+  margin: 20px 0 40px;
+}
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+.test-grid {
+    display: inline-grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 25px;
+}
+.test-card {
+border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  transition: background-color 0.2s;
+}
+.test-card:hover {
+  background-color: #f8fafc;
+}
+
+.test-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.test-desc {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.start-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #4b7bfd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background: #355df7;
+}
+.no-tests {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 16px;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.Available-test{
+  background-color: white;
+  padding-left: 12px;
+  border-radius: 8px;
+  width: 39vw;
+  height: auto;
+  margin-left: 9px;
+  border: 1px solid #e2e8f0;
+}
+.graphs-coming-soon {
+  width: 100%;
+  margin-left: 8px;
+  margin-right: 8px;
+  height: 280px;
+  background: #ffffff;
+  border: 1px solid #e0e4ff;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  text-align: center;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.loader-bars {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.bar {
+  width: 12px;
+  height: 45px;
+  background: #4b7bfd;
+  border-radius: 6px;
+  animation: barLoading 1s infinite ease-in-out;
+  opacity: 0.7;
+}
+.bar:nth-child(1) { animation-delay: 0s; }
+.bar:nth-child(2) { animation-delay: 0.15s; }
+.bar:nth-child(3) { animation-delay: 0.3s; }
+.bar:nth-child(4) { animation-delay: 0.45s; }
+
+@keyframes barLoading {
+  0% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1); }
+  100% { transform: scaleY(0.4); }
+}
+
+.coming-text {
+  font-size: 22px;
+  font-weight: 600;
+  color: #3a3a3a;
+}
+
+.coming-subtext {
+  font-size: 14px;
+  color: #777;
+  margin-top: 5px;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.header-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.student-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 30px;
+  margin-left: 20px;
+}
+.student-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+.student-email {
+  font-size: 14px;
+  color: #475569;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: #e0e7ff;
+  color: #3730a3;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.badge-outline {
+  background-color: white;
+  border: 1px solid #cbd5e1;
+  color: #475569;
+}
+
+.badge-default {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.badge-secondary {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+.header-card{
+  height: 170px;
+  width: 97vw;
+  background-color:rgba(82, 126, 255, 0.236);
+  border-radius: 9px;
+  margin-left: 10px;
+  margin-right: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+   border: 1px solid #e2e8f0;
+}
